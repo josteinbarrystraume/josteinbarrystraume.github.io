@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="180" height="120" fill="#faf1e8"/>
+  <g transform="translate(-17 20)" stroke-width="1.2" fill="none">
+    <path d="M0 12C50 200 80 -115 132 26S185 77 226 5" stroke="#b24c33"/>
+    <path d="M0 15C50 188 80 -106 132 29S185 77 226 5" stroke="#b24c33"/>
+    <path d="M0 18C50 176 80 -97 132 32S185 77 226 5" stroke="#b24c33"/>
+    <path d="M0 21C50 164 80 -88 132 35S185 77 226 5" stroke="#b24c33"/>
+    <path d="M0 24C50 152 80 -79 132 38S185 77 226 5" stroke="#b24c33"/>
+    <path d="M0 27C50 140 80 -70 132 41S185 77 226 5" stroke="#b24c33"/>
+    <path d="M0 30C50 128 80 -61 132 44S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 33C50 116 80 -52 132 47S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 36C50 104 80 -43 132 50S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 39C50 92 80 -34 132 53S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 42C50 80 80 -25 132 56S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 45C50 68 80 -16 132 59S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 48C50 56 80 -7 132 62S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 51C50 44 80 2 132 65S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 54C50 32 80 11 132 68S185 77 226 5" stroke="#7f2840"/>
+    <path d="M0 57C50 20 80 20 132 71S185 77 226 5" stroke="#7f2840"/>
+  </g>
+</svg>
